@@ -1,0 +1,6 @@
+name,email,type,application_id
+John Smith,john.smith@example.com,missing_documents,APP-2024-001
+Sarah Ahmed,sarah.ahmed@example.com,submission_confirmation,APP-2024-002
+Michael Lee,michael.lee@example.com,approval,APP-2024-003
+Fatima Khan,fatima.khan@example.com,refusal,APP-2024-004
+David Chen,david.chen@example.com,onboarding,APP-2024-005
